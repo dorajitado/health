@@ -1,0 +1,1 @@
+-keepclassmembers class kr.carelog.app.** { @android.webkit.JavascriptInterface <methods>; }

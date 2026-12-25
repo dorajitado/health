@@ -1,0 +1,9 @@
+old/
+.claude/
+__pycache__/
+node_modules/
+*.jks
+*.keystore
+keystore.properties
+local.properties
+*.zip
